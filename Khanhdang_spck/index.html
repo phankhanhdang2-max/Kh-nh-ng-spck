@@ -167,27 +167,31 @@
 
     </div>
 
-    <script>
-        document.getElementById("loginForm")
-        .addEventListener("submit", function(event) {
+    
+<script>
+    document.getElementById("loginForm")
+    .addEventListener("submit", function(event) {
 
-            event.preventDefault();
+        event.preventDefault();
 
-            let email = document.getElementById("email").value;
-            let password = document.getElementById("password").value;
+        let email = document.getElementById("email").value;
+        let password = document.getElementById("password").value;
 
-            if (email && password.length >= 6) {
-                document.getElementById("message").innerText =
-                    "Login form submitted successfully!";
-                document.getElementById("message").style.color = "green";
-            } else {
-                document.getElementById("message").innerText =
-                    "Password must contain at least 6 characters!";
-                document.getElementById("message").style.color = "red";
-            }
+        if (email && password.length >= 6) {
 
-        });
-    </script>
+            window.location.href = "home.html";
+
+        } else {
+
+            document.getElementById("message").innerText =
+                "Password must contain at least 6 characters!";
+
+            document.getElementById("message").style.color = "red";
+        }
+
+    });
+</script>
+
 
 </body>
 </html>

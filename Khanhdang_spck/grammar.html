@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grammar-Learning English</title>
+</head>
+<body>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f0fdf4;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: #16a34a;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* MAIN */
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .page-title h2 {
+            color: #15803d;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .page-title p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        /* TOPICS */
+        .topics {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 35px;
+        }
+
+        .topic-btn {
+            border: none;
+            background: white;
+            color: #15803d;
+            padding: 12px 22px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .topic-btn:hover {
+            background: #dcfce7;
+        }
+
+        .topic-btn.selected {
+            background: #16a34a;
+            color: white;
+        }
+
+        /* TOPIC TITLE */
+        #topicTitle {
+            font-size: 25px;
+            color: #15803d;
+            margin-bottom: 22px;
+        }
+
+        /* WORD LIST */
+        .word-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        /* WORD CARD */
+        .word-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .word-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+        }
+
+        .word-card h3 {
+            color: #16a34a;
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+
+        .pronunciation {
+            color: #888;
+            font-style: italic;
+            margin-bottom: 12px;
+        }
+
+        .meaning {
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+
+        .example {
+            color: #666;
+            font-size: 14px;
+            font-style: italic;
+            margin-bottom: 18px;
+        }
+
+        /* BUTTONS */
+        .action {
+            border: none;
+            padding: 10px 15px;
+            margin: 4px 3px 0 0;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            background: #dcfce7;
+            color: #15803d;
+            transition: 0.3s;
+        }
+
+        .action:hover {
+            background: #16a34a;
+            color: white;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #166534;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .word-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .container {
+                width: 92%;
+            }
+
+            .word-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Learning English</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="vocabulary.html">Vocabulary</a>
+            <a href="grammar.html">Grammar</a>
+            <a href="practice.html">Practice</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div class="page-title">
+            <h2>English Vocabulary</h2>
+            <p>Learn new words through different topics!</p>
+        </div>
+
+        
+
+    
+</body>
+</html>

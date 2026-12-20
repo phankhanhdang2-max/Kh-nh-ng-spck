@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning English - Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f7fdf9;
+            color: #333;
+        }
+
+        header {
+            background: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #58cc02;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #58cc02;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #777;
+            font-size: 17px;
+        }
+
+        .start-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 35px;
+            background: #58cc02;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: bold;
+            box-shadow: 0 5px 0 #46a302;
+        }
+
+        .start-btn:hover {
+            background: #46a302;
+        }
+
+        .section {
+            padding: 25px 7%;
+        }
+
+        .section h2 {
+            margin-bottom: 25px;
+            font-size: 25px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 18px;
+            border: 2px solid #e5f2e8;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #58cc02;
+        }
+
+        .card .icon {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #777;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .card a {
+            text-decoration: none;
+            color: #58cc02;
+            font-weight: bold;
+        }
+
+        .progress {
+            background: white;
+            margin: 30px 7%;
+            padding: 25px;
+            border-radius: 18px;
+            border: 2px solid #e5f2e8;
+        }
+
+        .progress-bar {
+            height: 15px;
+            background: #eee;
+            border-radius: 20px;
+            margin-top: 15px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            width: 65%;
+            height: 100%;
+            background: #58cc02;
+            border-radius: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">📚 Learning English</div>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="vocabulary.html">Vocabulary</a>
+            <a href="grammar.html">Grammar</a>
+            <a href="practice.html">Practice</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Learn English Every Day! 🌟</h1>
+
+        <p>
+            Small lessons, big progress.
+            Let's improve your English!
+        </p>
+
+        <a href="vocabulary.html" class="start-btn">
+            START LEARNING 🚀
+        </a>
+    </section>
+
+    <section class="section">
+        <h2>What do you want to learn today?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">📖</div>
+                <h3>Vocabulary</h3>
+                <p>Learn new English words and improve your vocabulary.</p>
+                <a href="vocabulary.html">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">✏️</div>
+                <h3>Grammar</h3>
+                <p>Understand English grammar from basic to advanced.</p>
+                <a href="grammar.html">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎯</div>
+                <h3>Practice</h3>
+                <p>Complete exercises and test your English skills.</p>
+                <a href="practice.html">Learn More →</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🏆</div>
+                <h3>Challenges</h3>
+                <p>Challenge yourself and become better every day.</p>
+                <a href="practice.html">Start Now →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="progress">
+        <h2>📊 Your Learning Progress</h2>
+        <p>Keep learning! You are doing great!</p>
+
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+
+        <p style="margin-top: 10px;">65% completed</p>
+    </section>
+
+    <footer>
+        © 2026 Learning English. All rights reserved.
+    </footer>
+
+</body>
+</html>
